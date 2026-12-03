@@ -1,12 +1,13 @@
-package PROJETOINOO;
+package edu.ifsp.infraasset.model;
 
 public class Computador extends Equipamento {
     private String processador;
-    private int capacidadeMemoria; 
+    private int capacidadeMemoria;
     private double DepreciacaoAnual = 0.20; // Depreciação anual de 20%
 
-    public Computador(String codigoPatrimonio, String descricao, double valor, int anoAquisicao, StatusManutencao statusManutencao, String processador, int capacidadeMemoria) {
-        super(codigoPatrimonio, descricao, valor, anoAquisicao, statusManutencao);
+    public Computador(String codigoPatrimonio, String descricao, double valor, int anoAquisicao, String processador, int capacidadeMemoria) {
+        // Inicializa os atributos herdados de Equipamento.
+        super(codigoPatrimonio, descricao, valor, anoAquisicao);
         this.processador = processador;
         this.capacidadeMemoria = capacidadeMemoria;
     }

@@ -1,8 +1,9 @@
-package PROJETOINOO;
+package edu.ifsp.infraasset.model;
 
+// Define os únicos estados de manutenção aceitos pelo sistema.
 public enum StatusManutencao {
     EM_MANUTENCAO("Em manutenção"),
-    OPERAICONAL("Operacional"),
+    OPERACIONAL("Operacional"),
     INATIVO("Inativo"),
     DANIFICADO("Danificado");
 
